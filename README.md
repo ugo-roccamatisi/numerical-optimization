@@ -31,6 +31,7 @@ Four labs from the numerical optimization course at Centrale Lille, implemented 
 ├── lab2/lab2.ipynb
 ├── lab3/lab3.ipynb
 ├── lab4/lab4.ipynb
+├── report/               # Report (PDF, in French)
 ├── docs/                 # Figures used in this README
 └── requirements.txt
 ```
