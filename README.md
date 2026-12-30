@@ -2,6 +2,8 @@
 
 Four labs from the numerical optimization course at Centrale Lille, implemented from scratch in NumPy: gradient descent and line search, Newton and quasi-Newton (BFGS) methods, constrained optimization with interior points and Uzawa's algorithm, and ℓ1-regularized stochastic optimization with ISTA.
 
+**Report (in French, 3 pages): [report/report_optimization.pdf](report/report_optimization.pdf)**
+
 ![Gradient descent with optimal step on increasingly ill-conditioned quadratics, C = 1 to 32](docs/gradient-conditioning.png)
 
 ## Highlights
